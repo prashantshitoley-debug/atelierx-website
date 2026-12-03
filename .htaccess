@@ -1,0 +1,9 @@
+ErrorDocument 404 /404.html
+Options -Indexes
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Old sign-in addresses go to the plan site
+Redirect 302 /login.html https://plan.atelierx.co.in/

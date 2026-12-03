@@ -1,0 +1,5 @@
+# The AtelierX plan moved to https://plan.atelierx.co.in/
+# Every old address under /plan/ (pages, data, files) is sent there; nothing here is served any more.
+Options -Indexes
+RewriteEngine On
+RewriteRule ^ https://plan.atelierx.co.in/ [R=302,L]
